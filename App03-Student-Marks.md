@@ -7,6 +7,8 @@ The first version of this application will allow a tutor to enter a single mark 
 * Calculate and display the mean mark, the minimum mark and the maximum mark
 * Calculate and display a grade profile (the percentage of students obtaining each grade)
 # Design
+![image](https://user-images.githubusercontent.com/114736407/225885529-0a37150c-9b92-4419-8e07-c1433d347106.png)
+
 # Testing
 ## Ensuring the marks entered fall between 0-100
 ![image](https://user-images.githubusercontent.com/114736407/225862487-fbff303d-356f-42c5-9049-2a671c91bd7a.png)
