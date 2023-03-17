@@ -16,6 +16,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ![image](https://user-images.githubusercontent.com/114736407/225862654-9e270483-f027-4eaf-be4f-29cda15aed21.png)
 ## Grade Profile
 ![image](https://user-images.githubusercontent.com/114736407/225862701-b74e404a-c4db-4fb3-bc85-40945d80792f.png)
+## Full app testing
+![image](https://user-images.githubusercontent.com/114736407/225862852-e814b3da-72cf-4e1d-93af-648a71aab70f.png)
 
 # Evaluation
 The Grade Calculator app is a simple console application that allows tutors to input marks for a list of students, calculates the corresponding grades for each student, and provides basic statistical analysis of the marks.
